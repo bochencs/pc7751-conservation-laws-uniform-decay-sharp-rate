@@ -1,0 +1,6 @@
+# AI Trajectory Summary (PC-007751)
+
+- **AI models and settings:** GPT-6 series
+- **Role of AI assistance:** Literature verification against primary PDFs (Talamini `arXiv:2507.18427` / `doi:10.1007/s00526-026-03333-1`, Bianchini–Bressan `arXiv:math/0111321`, Ancona–Marconi–Talamini `arXiv:2502.12840`, Haspot–Jana `arXiv:2611.34833`), derivation of the Riemann-normalized cubic crossing cancellation, small-amplitude viscous positive-wave estimate (Lemma 1), scale-doubling lemma (Lemma 2), uniform $L^\infty$ decay, Goursat-entropy $L^1$ bound, and sharp $t^{-1/2}$ rate (`PROOF.md`), exact rational consistency checks (`check_7751.py`), independent line-by-line review against primary references, and LaTeX typesetting (`paper.tex`).
+- **Verification:** `python3 -I -B check_7751.py` runs deterministically with Python standard library only (tested identically on Python 3.9 and Python 3.15), verifying 432 profile derivative identities, 432 Riemann-coordinate crossing cancellations, and 818 threshold/adaptive-time bounds.
+- **Session trace:** `trace/session_trace.jsonl` records the sanitized chronological derivation and independent review events (`2026-12-26T08:33:27Z` to `2026-12-26T09:18:31Z`, 76 events across 2 sessions).

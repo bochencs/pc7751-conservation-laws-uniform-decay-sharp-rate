@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Uniform Spatial Decay and Sharp Square-Root Rate for Bounded Vanishing-Viscosity Solutions of 2x2 Conservation Laws (PC-007751)"
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: University of Hong Kong
+date-released: 2026-12-26
+license: CC-BY-4.0
